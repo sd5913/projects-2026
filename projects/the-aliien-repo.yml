@@ -5,4 +5,7 @@ image: "assets/bothpls.webp"
 image_alt: "A BothPls weekend poll with two options: go for a picnic or see a movie."
 action: play
 link: "https://the-aliien-repo-oqpi.vercel.app/"
-credits: "The Aliien"
+download:
+  label: "Download for iOS (TestFlight)"
+  link: "https://testflight.apple.com/join/B5gDWkjc"
+credits: "Team The Aliien"
