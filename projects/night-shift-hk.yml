@@ -1,0 +1,7 @@
+repo: sd5913/Night-Shift-HK
+title: Night Shift HK
+description: Enjoy a cozy taxi night shift. For the demo in the link, it may need 1min server startup. Download it and run it locally for the best experience. 
+image: assets/night-shift-hk_thumbnail.png
+image_alt: thumbnail
+action: play
+link: https://night-shift-hk.onrender.com/
