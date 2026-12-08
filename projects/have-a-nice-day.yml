@@ -1,3 +1,5 @@
 repo: "sd5913/have-a-nice-day"
 title: "Little Cat Kitchen"
-description: "Cook and serve a changing cast of cats."
+description: "Gesture-based 3D cozy cooking game where players use webcam hand tracking to pick, move, and mix ingredients for cat customers (webcam required; local build)."
+image: "assets/little-cat-kitchen.png"
+image_alt: "Little Cat Kitchen gameplay scene featuring cute cats and cooking ingredients"
