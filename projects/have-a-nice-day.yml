@@ -1,3 +1,5 @@
 repo: "sd5913/have-a-nice-day"
 title: "Little Cat Kitchen"
-description: "Cook and serve a changing cast of cats."
+description: "Little Cat Kitchen is a gesture-based 3D cozy cooking game that combines natural hand interaction, virtual pet experiences, and casual cooking gameplay. Players take on the role of a chef in a small cat restaurant, preparing personalized meals for different cat customers. Using real-time webcam-based hand tracking, players can select, grab, move, and mix ingredients to fulfill customer orders."
+image: "assets/little-cat-kitchen.png"
+image_alt: "Little Cat Kitchen gameplay scene featuring cute cats and cooking ingredients"
