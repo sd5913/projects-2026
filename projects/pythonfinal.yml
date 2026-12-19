@@ -3,3 +3,5 @@ title: "Dark Campaign"
 description: "Command a hidden fleet, deduce enemy ship roles and protect your mothership in a space strategy board game. Requires 2–4 players, each with a GitHub account."
 action: play
 link: https://pythonfinal-online.ruiyixuan2.workers.dev
+image: assets/pythonfinal.webp
+image_alt: "A circular space battle map beside the fleet console."
